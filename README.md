@@ -1,1 +1,2 @@
-# ai-noticeboard
+hello!
+this is my first repository!!
